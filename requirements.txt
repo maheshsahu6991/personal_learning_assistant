@@ -1,0 +1,13 @@
+document_loader
+dotenv
+embedding_generator
+langchain==0.3.27
+langchain_community
+langchain_openai
+langchain_text_splitters
+os
+pathlib
+rag_pipeline
+streamlit==1.48.1
+text_processor
+vector_store
