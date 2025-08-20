@@ -29,6 +29,6 @@ pip install -r requirements.txt
 
 ## create a .env file for below keys
 
-OPENAI_API_KEY='<your key>'
-EMBEDDING_MODEL='<model name>'
-LLM_MODEL='<model name>'
+OPENAI_API_KEY='your key'
+EMBEDDING_MODEL='model name'
+LLM_MODEL='model name'
